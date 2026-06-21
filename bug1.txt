@@ -1,0 +1,14 @@
+[BUG REPORT]
+
+- Thử thách: Challenge 3 - Roba Robot T-Pose (3D Simple)
+- Trang lỗi: Giao diện chi tiết repository đã nộp (https://creatorhub.robalabs.com/repositories/217)
+- Tên lỗi: Lỗi hiển thị nút "Start Simulator" và thông báo lỗi "Failed to start simulation" trên các thử thách thiết kế 3D.
+
+Mô tả chi tiết:
+Khi người dùng nộp bài cho các thử thách thuần về dựng hình 3D (3D Modeling & Animation) như Challenge 3 hoặc Challenge 5, trang chi tiết bài nộp (Repository Detail) vẫn hiển thị nút "Start Simulator" ở phần điều khiển. Khi người dùng bấm vào nút này, hệ thống cố gắng khởi chạy container giả lập nhưng thất bại và hiển thị một thông báo lỗi màu đỏ ở góc trên bên phải màn hình: "Failed to start simulation".
+
+Ảnh hưởng:
+Gây nhầm lẫn cho người nộp bài, khiến họ tưởng rằng tệp mô hình 3D (.glb) của họ bị lỗi hoặc bài nộp không hợp lệ, trong khi thực tế thử thách này không cần chạy mô phỏng vật lý.
+
+Đề xuất khắc phục:
+Ẩn nút "Start Simulator" trên giao diện của các thử thách thuộc thể loại Dựng hình/Thiết kế 3D (3D Modeling), chỉ hiển thị nút này cho các thử thách lập trình điều khiển (Coding) có cấu hình container chạy ngầm.
